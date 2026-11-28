@@ -1,0 +1,9 @@
+\begin{table*}[t]\centering\caption{NL$\to$LTL semantic accuracy (\%, exact LTLf equivalence with the reference) on paraphrases of seen formulas, on unseen formulas composed of seen propositions (Unseen comp.), and on unseen formulas that contain propositions absent from training (Unseen prop.); $n$ = number of test pairs. Exact match / validity in Supplementary results.}\label{tab:nl2ltl}
+\footnotesize\setlength{\tabcolsep}{3pt}\begin{tabular}{lcccccccccccc}\toprule
+ & \multicolumn{3}{c}{lane-change} & \multicolumn{3}{c}{follow} & \multicolumn{3}{c}{overtake} & \multicolumn{3}{c}{park}\\
+ & S & U-c & U-p & S & U-c & U-p & S & U-c & U-p & S & U-c & U-p\\\midrule
+$n$ & 252 & 50 & 0 & 252 & 0 & 38 & 251 & 50 & 0 & 252 & 5 & 45\\\midrule
+retrieval & 100.0 & 0.0 & -- & 100.0 & -- & 0.0 & 100.0 & 0.0 & -- & 100.0 & 0.0 & 0.0\\
+bart-free & 100.0 & 94.0 & -- & 100.0 & -- & 21.1 & 100.0 & 70.0 & -- & 100.0 & 80.0 & 0.0\\
+bart-constrained & 100.0 & 94.0 & -- & 100.0 & -- & 21.1 & 100.0 & 88.0 & -- & 100.0 & 80.0 & 0.0\\
+\bottomrule\end{tabular}\end{table*}

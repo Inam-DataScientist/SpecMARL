@@ -1,0 +1,10 @@
+\begin{table}[t]\centering\caption{Error categories of NL$\to$LTL translations on unseen formulas (number of test pairs).}\label{tab:nlerr}
+\footnotesize\resizebox{\columnwidth}{!}{\begin{tabular}{llcccccc}\toprule
+System & Split & correct & invalid & atoms & temporal & deadline & structure\\\midrule
+retrieval & unseen-comp & 0 & 0 & 75 & 0 & 0 & 30\\
+retrieval & unseen-prop & 0 & 0 & 83 & 0 & 0 & 0\\
+bart-free & unseen-comp & 86 & 0 & 15 & 4 & 0 & 0\\
+bart-free & unseen-prop & 8 & 8 & 67 & 0 & 0 & 0\\
+bart-constrained & unseen-comp & 95 & 0 & 7 & 3 & 0 & 0\\
+bart-constrained & unseen-prop & 8 & 0 & 75 & 0 & 0 & 0\\
+\bottomrule\end{tabular}}\end{table}

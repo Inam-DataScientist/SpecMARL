@@ -1,0 +1,12 @@
+\begin{table}[t]\centering\caption{Shield-trained policies deployed with and without the shield (violation \% / collision \%).}\label{tab:deploy}
+\footnotesize\begin{tabular}{llcc}\toprule Scen. & Method & With shield & Shield removed\\\midrule
+Highway & MAPPO + shield & 0.0 / 1.2 & 100.0 / 99.5\\
+Highway & \quad w/o shield distillation & 0.0 / 1.6 & 100.0 / 99.4\\
+Highway & \textbf{SpecMARL (ours)} & 0.0 / 0.0 & 0.5 / 0.0\\
+Merge & MAPPO + shield & 36.2 / 0.9 & 100.0 / 97.9\\
+Merge & \quad w/o shield distillation & 1.1 / 0.9 & 100.0 / 99.3\\
+Merge & \textbf{SpecMARL (ours)} & 3.8 / 0.7 & 5.7 / 0.8\\
+Stop\&go & MAPPO + shield & 0.0 / 2.0 & 100.0 / 99.9\\
+Stop\&go & \quad w/o shield distillation & 0.0 / 2.1 & 100.0 / 100.0\\
+Stop\&go & \textbf{SpecMARL (ours)} & 0.0 / 0.1 & 0.7 / 0.1\\
+\bottomrule\end{tabular}\end{table}

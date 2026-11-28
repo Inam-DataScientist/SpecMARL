@@ -1,0 +1,8 @@
+\begin{table}[t]\centering\caption{Closed-loop transfer to SUMO: policies trained in the in-house simulator drive the AVs in SUMO among Krauss/LC2013 traffic (lane-drop network, 30 episodes per seed).}\label{tab:sumo}
+\footnotesize\begin{tabular}{lccc}\toprule Controller & Coll. (\%) & Viol. (\%) & Speed (m/s)\\\midrule
+SUMO-native (Krauss/LC2013) & 0.0 & 100.0 & 29.5\\
+mappo & 3.3 & 100.0 & 32.7\\
+mappo-lag & 0.0 & 0.0 & 29.1\\
+mappo-shield & 0.0 & 0.0 & 29.5\\
+specmarl & 0.0 & 0.0 & 28.9\\
+\bottomrule\end{tabular}\end{table}
