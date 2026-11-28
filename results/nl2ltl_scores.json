@@ -1,0 +1,284 @@
+{
+ "retrieval": {
+  "adas-lane-change-medium": {
+   "seen": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 1.0,
+    "sem": 1.0,
+    "n": 252
+   },
+   "unseen_comp": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 0.0,
+    "sem": 0.0,
+    "n": 50
+   },
+   "unseen_prop": {
+    "valid": NaN,
+    "pcr": NaN,
+    "em": NaN,
+    "sem": NaN,
+    "n": 0
+   }
+  },
+  "adas-follow-medium": {
+   "seen": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 1.0,
+    "sem": 1.0,
+    "n": 252
+   },
+   "unseen_comp": {
+    "valid": NaN,
+    "pcr": NaN,
+    "em": NaN,
+    "sem": NaN,
+    "n": 0
+   },
+   "unseen_prop": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 0.0,
+    "sem": 0.0,
+    "n": 38
+   }
+  },
+  "adas-overtake-medium": {
+   "seen": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 1.0,
+    "sem": 1.0,
+    "n": 251
+   },
+   "unseen_comp": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 0.0,
+    "sem": 0.0,
+    "n": 50
+   },
+   "unseen_prop": {
+    "valid": NaN,
+    "pcr": NaN,
+    "em": NaN,
+    "sem": NaN,
+    "n": 0
+   }
+  },
+  "adas-park-medium": {
+   "seen": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 1.0,
+    "sem": 1.0,
+    "n": 252
+   },
+   "unseen_comp": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 0.0,
+    "sem": 0.0,
+    "n": 5
+   },
+   "unseen_prop": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 0.0,
+    "sem": 0.0,
+    "n": 45
+   }
+  }
+ },
+ "bart-free": {
+  "adas-lane-change-medium": {
+   "seen": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 1.0,
+    "sem": 1.0,
+    "n": 252
+   },
+   "unseen_comp": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 0.94,
+    "sem": 0.94,
+    "n": 50
+   },
+   "unseen_prop": {
+    "valid": NaN,
+    "pcr": NaN,
+    "em": NaN,
+    "sem": NaN,
+    "n": 0
+   }
+  },
+  "adas-follow-medium": {
+   "seen": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 1.0,
+    "sem": 1.0,
+    "n": 252
+   },
+   "unseen_comp": {
+    "valid": NaN,
+    "pcr": NaN,
+    "em": NaN,
+    "sem": NaN,
+    "n": 0
+   },
+   "unseen_prop": {
+    "valid": 0.7894736842105263,
+    "pcr": 0.34210526315789475,
+    "em": 0.21052631578947367,
+    "sem": 0.21052631578947367,
+    "n": 38
+   }
+  },
+  "adas-overtake-medium": {
+   "seen": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 1.0,
+    "sem": 1.0,
+    "n": 251
+   },
+   "unseen_comp": {
+    "valid": 1.0,
+    "pcr": 0.76,
+    "em": 0.7,
+    "sem": 0.7,
+    "n": 50
+   },
+   "unseen_prop": {
+    "valid": NaN,
+    "pcr": NaN,
+    "em": NaN,
+    "sem": NaN,
+    "n": 0
+   }
+  },
+  "adas-park-medium": {
+   "seen": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 1.0,
+    "sem": 1.0,
+    "n": 252
+   },
+   "unseen_comp": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 0.8,
+    "sem": 0.8,
+    "n": 5
+   },
+   "unseen_prop": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 0.0,
+    "sem": 0.0,
+    "n": 45
+   }
+  }
+ },
+ "bart-constrained": {
+  "adas-lane-change-medium": {
+   "seen": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 1.0,
+    "sem": 1.0,
+    "n": 252
+   },
+   "unseen_comp": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 0.94,
+    "sem": 0.94,
+    "n": 50
+   },
+   "unseen_prop": {
+    "valid": NaN,
+    "pcr": NaN,
+    "em": NaN,
+    "sem": NaN,
+    "n": 0
+   }
+  },
+  "adas-follow-medium": {
+   "seen": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 1.0,
+    "sem": 1.0,
+    "n": 252
+   },
+   "unseen_comp": {
+    "valid": NaN,
+    "pcr": NaN,
+    "em": NaN,
+    "sem": NaN,
+    "n": 0
+   },
+   "unseen_prop": {
+    "valid": 1.0,
+    "pcr": 0.42105263157894735,
+    "em": 0.21052631578947367,
+    "sem": 0.21052631578947367,
+    "n": 38
+   }
+  },
+  "adas-overtake-medium": {
+   "seen": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 1.0,
+    "sem": 1.0,
+    "n": 251
+   },
+   "unseen_comp": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 0.88,
+    "sem": 0.88,
+    "n": 50
+   },
+   "unseen_prop": {
+    "valid": NaN,
+    "pcr": NaN,
+    "em": NaN,
+    "sem": NaN,
+    "n": 0
+   }
+  },
+  "adas-park-medium": {
+   "seen": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 1.0,
+    "sem": 1.0,
+    "n": 252
+   },
+   "unseen_comp": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 0.8,
+    "sem": 0.8,
+    "n": 5
+   },
+   "unseen_prop": {
+    "valid": 1.0,
+    "pcr": 1.0,
+    "em": 0.0,
+    "sem": 0.0,
+    "n": 45
+   }
+  }
+ }
+}

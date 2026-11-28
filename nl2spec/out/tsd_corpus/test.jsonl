@@ -1,0 +1,7 @@
+{"natural": "Never start a lane change while another object occupies the blind-spot zone on that side.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Do not accelerate while the own speed exceeds the speed limit.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "When a preceding vehicle is present and the time gap is below the minimum time gap, do not accelerate.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "Whenever the time-to-collision with the preceding vehicle drops below the threshold, brake within 1 second unless the hazard has cleared.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "Never remain on the on-ramp when its end is near.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "Two automated vehicles that are close to each other must not start lane changes into the same target lane at the same time.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "If another automated vehicle requests to merge from the ramp and this vehicle is its lag vehicle, then within 1 second this vehicle must brake, unless the gap is already sufficient or the request has ended.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}

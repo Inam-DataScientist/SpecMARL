@@ -1,0 +1,22 @@
+\begin{table*}[t]\centering\caption{Scalability in the number of AVs $N$ (fixed number of human vehicles, i.e. increasing penetration rate): violation / at-fault collision (\%) / speed (m/s) / shield time per step (ms).}\label{tab:scale}
+\footnotesize\begin{tabular}{llccc}\toprule $N$ & Method & Highway & Merge & Stop\&go\\\midrule
+4 & mappo-lag & 0.2 / 0.0 / 26.9 / 0.23 & 70.1 / 7.0 / 25.8 / 0.24 & 9.2 / 1.9 / 25.5 / 0.24\\
+4 & mappo-shield & 0.0 / 0.5 / 27.9 / 1.02 & 36.2 / 0.5 / 25.3 / 1.24 & 0.0 / 1.4 / 25.8 / 1.02\\
+4 & specmarl-indep & 0.0 / 0.0 / 26.8 / 1.24 & 3.0 / 0.2 / 24.5 / 1.43 & 0.0 / 0.0 / 23.2 / 1.24\\
+4 & specmarl & 0.0 / 0.0 / 26.8 / 1.03 & 3.8 / 0.4 / 22.8 / 1.23 & 0.0 / 0.0 / 23.3 / 1.03\\
+\midrule
+2 & mappo-lag & 1.2 / 0.2 / 27.3 / 0.18 & -- / -- / -- / -- & 2.7 / 0.7 / 26.0 / 0.18\\
+2 & mappo-shield & 0.0 / 0.7 / 28.2 / 0.46 & -- / -- / -- / -- & 0.0 / 1.0 / 26.2 / 0.46\\
+2 & specmarl-indep & 0.0 / 0.0 / 27.1 / 0.50 & -- / -- / -- / -- & 0.0 / 0.0 / 23.4 / 0.50\\
+2 & specmarl & 0.0 / 0.0 / 27.1 / 0.46 & -- / -- / -- / -- & 0.0 / 0.0 / 23.4 / 0.46\\
+\midrule
+6 & mappo-lag & -- / -- / -- / -- & 87.8 / 6.8 / 25.1 / 0.29 & -- / -- / -- / --\\
+6 & mappo-shield & -- / -- / -- / -- & 47.7 / 0.5 / 24.8 / 2.34 & -- / -- / -- / --\\
+6 & specmarl-indep & -- / -- / -- / -- & 3.3 / 0.5 / 18.4 / 2.84 & -- / -- / -- / --\\
+6 & specmarl & -- / -- / -- / -- & 6.0 / 0.7 / 18.4 / 2.32 & -- / -- / -- / --\\
+\midrule
+8 & mappo-lag & 0.0 / 0.0 / 26.2 / 0.32 & 93.2 / 16.8 / 24.3 / 0.34 & 5.0 / 0.3 / 23.0 / 0.32\\
+8 & mappo-shield & 0.0 / 0.3 / 27.2 / 2.93 & 67.5 / 1.3 / 24.1 / 3.85 & 0.0 / 2.0 / 24.9 / 2.93\\
+8 & specmarl-indep & 0.0 / 0.0 / 26.3 / 3.98 & 3.0 / 1.8 / 20.9 / 4.75 & 0.0 / 0.0 / 22.9 / 3.97\\
+8 & specmarl & 0.0 / 0.0 / 26.2 / 2.92 & 1.8 / 1.5 / 19.6 / 3.78 & 0.0 / 0.0 / 22.9 / 2.91\\
+\bottomrule\end{tabular}\end{table*}

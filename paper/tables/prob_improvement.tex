@@ -1,0 +1,21 @@
+\begin{table}[t]\centering\caption{Probability that SpecMARL improves on each baseline (seed level, Agarwal et al. 2021) for violations and at-fault collisions (lower is better) and return (higher is better); IQM of episode return.}\label{tab:poi}
+\footnotesize\resizebox{\columnwidth}{!}{\begin{tabular}{llcccc}\toprule Scen. & Baseline & P(viol.) & P(at-fault) & P(return) & IQM return\\\midrule
+Highway & mappo & 1.00 & 1.00 & 0.00 & 70.6\\
+Highway & mappo-rs-as & 0.70 & 0.50 & 0.44 & 61.7\\
+Highway & mappo-lag & 0.70 & 0.50 & 0.12 & 61.8\\
+Highway & mappo-shield & 0.50 & 0.90 & 0.00 & 64.3\\
+Highway & idm-mobil & 1.00 & 0.70 & 1.00 & 55.8\\
+Highway & \textbf{SpecMARL} & & & & 61.6\\\midrule
+Merge & mappo & 1.00 & 1.00 & 0.00 & 66.4\\
+Merge & mappo-rs-as & 1.00 & 1.00 & 0.04 & 59.6\\
+Merge & mappo-lag & 1.00 & 1.00 & 0.04 & 59.3\\
+Merge & mappo-shield & 1.00 & 0.56 & 0.00 & 58.4\\
+Merge & idm-mobil & 1.00 & 0.92 & 0.80 & 48.8\\
+Merge & \textbf{SpecMARL} & & & & 54.4\\\midrule
+Stop\&go & mappo & 1.00 & 1.00 & 0.00 & 64.8\\
+Stop\&go & mappo-rs-as & 1.00 & 0.90 & 0.00 & 58.6\\
+Stop\&go & mappo-lag & 1.00 & 1.00 & 0.00 & 58.5\\
+Stop\&go & mappo-shield & 0.50 & 1.00 & 0.00 & 59.3\\
+Stop\&go & idm-mobil & 1.00 & 1.00 & 0.76 & 53.6\\
+Stop\&go & \textbf{SpecMARL} & & & & 53.5\\\midrule
+\bottomrule\end{tabular}}\end{table}

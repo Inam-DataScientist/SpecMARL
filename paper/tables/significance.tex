@@ -1,0 +1,29 @@
+\begin{table}[t]\centering\caption{Welch $t$-test $p$-values (seed means) of SpecMARL vs. baselines.}\label{tab:sig}\footnotesize\begin{tabular}{llcc}\toprule Scen. & Baseline & $p$(viol.) & $p$(coll.)\\\midrule
+Highway & IDM/MOBIL & 1.81e-06 & 0.0161\\
+Highway & IDM/MOBIL + shield & nan & 0.0341\\
+Highway & IPPO & 0 & 0.0343\\
+Highway & MAPPO & 0 & 0.00767\\
+Highway & MAPPO + RS & 0.109 & nan\\
+Highway & MAPPO + AS & 0 & 0.0569\\
+Highway & MAPPO + RS + AS & 0.208 & nan\\
+Highway & MAPPO-Lag & 0.178 & nan\\
+Highway & MAPPO + shield & nan & 0.00926\\
+Merge & IDM/MOBIL & 2.78e-08 & 0.0423\\
+Merge & IDM/MOBIL + shield & 1.37e-07 & 0.768\\
+Merge & IPPO & 1.49e-06 & 0.00221\\
+Merge & MAPPO & 1.49e-06 & 0.00612\\
+Merge & MAPPO + RS & 2.53e-07 & 0.000383\\
+Merge & MAPPO + AS & 1.49e-06 & 0.00017\\
+Merge & MAPPO + RS + AS & 3.22e-07 & 0.000596\\
+Merge & MAPPO-Lag & 2.41e-06 & 0.0113\\
+Merge & MAPPO + shield & 1.95e-05 & 0.685\\
+Stop\&go & IDM/MOBIL & 1.72e-06 & 0.0244\\
+Stop\&go & IDM/MOBIL + shield & nan & 0.0667\\
+Stop\&go & IPPO & 0 & 0.0031\\
+Stop\&go & MAPPO & 0 & 0.000583\\
+Stop\&go & MAPPO + RS & 0.000294 & 0.0024\\
+Stop\&go & MAPPO + AS & 0 & 0.00102\\
+Stop\&go & MAPPO + RS + AS & 0.0151 & 0.0813\\
+Stop\&go & MAPPO-Lag & 0.00637 & 0.00635\\
+Stop\&go & MAPPO + shield & nan & 0.000355\\
+\bottomrule\end{tabular}\end{table}

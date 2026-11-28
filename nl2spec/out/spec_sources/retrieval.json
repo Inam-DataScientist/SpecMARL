@@ -1,0 +1,10 @@
+{
+ "R1": "G | ! SOC ! SLC",
+ "R2": "G | ! OS > TS ! AI",
+ "R3": "G | ! & PP TG < MTG ! AI",
+ "R4": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM",
+ "R6": "G | ! UG HB",
+ "R5": "G ! & ONR REN",
+ "C1": "G ! & & SLCI SLCJ STLN",
+ "C2": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ"
+}

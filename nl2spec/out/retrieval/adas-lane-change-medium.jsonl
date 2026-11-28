@@ -1,0 +1,302 @@
+{"natural": "Always ensure that If a lateral hazard is close, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that Whenever the vehicle is in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that If the vehicle is in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case a nearby side object is detected, do not start a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that As long as the vehicle remains in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "First keep the lane, then check the blind spot.", "gold": "F & KL F CBS", "pred": "F & SO F CBS"}
+{"natural": "Always ensure that If the car remains in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as the vehicle remains in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that Whenever a lateral hazard is close, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that Whenever a close side object is detected, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that As long as the lane change begins, it must eventually finish.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that In case the lane change begins, it must eventually finish.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that In case the vehicle stays in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that When the car is in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that When a side obstacle is close, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that As long as a lateral hazard is close, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case a lane change is started, it should eventually finish.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that In case a lane change is started, the maneuver should eventually complete.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that Whenever the car is in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case a lane change starts, it must eventually be finished.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that In case the car is in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "First keep the lane, then maintain a safe distance ahead.", "gold": "F & KL F SGA", "pred": "F & SGA F KL"}
+{"natural": "Always ensure that In case the car is in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that Whenever a lateral hazard is close, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that As long as the lane change begins, the maneuver should eventually complete.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that As long as a lane change starts, the lane change must eventually be completed.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that In case a side obstacle is close, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case a lane change is underway, it must eventually be finished.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that In case the vehicle remains in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that When the vehicle remains in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as a side object is close, never start a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case a nearby side object is detected, never start a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that If the vehicle remains in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that Whenever the vehicle is in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case the car remains in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case a lane change is started, it must eventually finish.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that If a nearby side object is detected, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that If a lateral hazard is close, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case a side object is close, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case a side obstacle is close, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that When the vehicle remains in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that If the vehicle remains in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "First check the mirrors, then change to the left lane.", "gold": "F & CM F LCL", "pred": "F & SL F CM"}
+{"natural": "Always ensure that Whenever a side object is close, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that As long as a nearby side object is detected, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case a side obstacle is close, do not start a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that As long as a lane change is started, the lane change must eventually be completed.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that In case the vehicle stays in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case lane change is initiated, it must eventually finish.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "First change to the left lane, then stay within the speed limit.", "gold": "F & LCL F SWL", "pred": "F & LCR F SWL"}
+{"natural": "Always ensure that As long as the vehicle remains in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as lane change is initiated, it should eventually finish.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that Whenever the vehicle is in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that When the car remains in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that If the vehicle remains in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Only change to the left lane after you check the mirrors and the blind spot.", "gold": "G | ! LCL & CM CBS", "pred": "F & SL F CBS"}
+{"natural": "Always ensure that As long as a close side object is detected, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that Whenever the vehicle remains in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that If a close side object is detected, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that If the vehicle remains in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "First keep the lane, then check the mirrors.", "gold": "F & KL F CM", "pred": "F & SO F CM"}
+{"natural": "Always ensure that As long as lane change is initiated, the maneuver should eventually complete.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that Whenever the car is in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that If a close side object is detected, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that When a nearby side object is detected, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "First change to the left lane, then cancel the signal.", "gold": "F & LCL F SO", "pred": "F & SO F LCL"}
+{"natural": "Always ensure that When a side object is close, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that When the vehicle remains in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case a lane change is started, it must eventually be finished.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that When a lateral hazard is close, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "First change to the left lane, then keep the lane.", "gold": "F & LCL F KL", "pred": "F & LCR F KL"}
+{"natural": "Always ensure that In case the lane change begins, the lane change must eventually be completed.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that As long as a close side object is detected, do not start a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that When the car remains in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "First check the blind spot, then cancel the signal.", "gold": "F & CBS F SO", "pred": "F & SO F CBS"}
+{"natural": "Always ensure that When the vehicle remains in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that When the vehicle stays in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that If the car remains in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that Whenever the car remains in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that When the vehicle is in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "First check the blind spot, then keep the lane.", "gold": "F & CBS F KL", "pred": "F & SO F CBS"}
+{"natural": "Always ensure that If the car is in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "First check the blind spot, then turn on the left signal.", "gold": "F & CBS F SL", "pred": "F & SL F CBS"}
+{"natural": "Always ensure that In case the lane change begins, it should eventually finish.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "First keep the lane, then cancel the signal.", "gold": "F & KL F SO", "pred": "F & SO F KL"}
+{"natural": "Always ensure that If a nearby side object is detected, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case a lane change is started, the lane change must eventually be completed.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that In case lane change is initiated, the maneuver should eventually complete.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that In case a lateral hazard is close, do not start a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that As long as a side object is close, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case a side obstacle is close, never start a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case a close side object is detected, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that Whenever the car is in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "First check the blind spot, then change to the right lane.", "gold": "F & CBS F LCR", "pred": "F & SR F CBS"}
+{"natural": "Always ensure that Whenever the car remains in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that If the vehicle is in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as a side obstacle is close, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that When a close side object is detected, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "First change to the left lane, then check the mirrors.", "gold": "F & LCL F CM", "pred": "F & SL F CM"}
+{"natural": "Always ensure that As long as lane change is initiated, it must eventually finish.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that Whenever the vehicle is in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that Whenever a nearby side object is detected, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case a lane change starts, the lane change must eventually be completed.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that As long as a side object is close, do not start a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that When the vehicle stays in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "First change to the right lane, then check the mirrors.", "gold": "F & LCR F CM", "pred": "F & SR F CM"}
+{"natural": "First check the blind spot, then check the mirrors.", "gold": "F & CBS F CM", "pred": "F & SO F CM"}
+{"natural": "Always ensure that If the vehicle stays in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case the car remains in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Only change to the right lane after you check the mirrors and the blind spot.", "gold": "G | ! LCR & CM CBS", "pred": "F & SR F CBS"}
+{"natural": "Always ensure that In case a nearby side object is detected, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "First change to the left lane, then turn on the right signal.", "gold": "F & LCL F SR", "pred": "F & LCR F SL"}
+{"natural": "First check the blind spot, then stay within the speed limit.", "gold": "F & CBS F SWL", "pred": "F & LCR F SWL"}
+{"natural": "Always ensure that If a side object is close, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that Whenever a lateral hazard is close, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that Whenever the car remains in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as a nearby side object is detected, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case a lane change starts, the maneuver should eventually complete.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that Whenever a nearby side object is detected, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "First check the mirrors, then check the blind spot.", "gold": "F & CM F CBS", "pred": "F & SO F CBS"}
+{"natural": "Always ensure that As long as a lane change is underway, it should eventually finish.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that As long as a lane change is started, it should eventually finish.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that If the car is in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that When the car remains in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that Whenever the car remains in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that Whenever the car is in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "First check the mirrors, then cancel the signal.", "gold": "F & CM F SO", "pred": "F & SO F CM"}
+{"natural": "Always ensure that As long as a lane change is started, it must eventually finish.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that As long as a lane change starts, it must eventually finish.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "First keep the lane, then stay within the speed limit.", "gold": "F & KL F SWL", "pred": "F & LCR F SWL"}
+{"natural": "Always ensure that As long as a close side object is detected, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that As long as the vehicle remains in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as a lateral hazard is close, do not start a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that As long as the vehicle is in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case the vehicle is in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that If a side object is close, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case a nearby side object is detected, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that Whenever the vehicle remains in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as a side obstacle is close, do not start a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that If the vehicle is in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that When the car is in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as a nearby side object is detected, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case a lateral hazard is close, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case a lateral hazard is close, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that If a nearby side object is detected, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that When a nearby side object is detected, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case a close side object is detected, never start a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that Whenever the vehicle stays in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as a lane change is underway, it must eventually finish.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that In case a lateral hazard is close, never start a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case the vehicle stays in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case lane change is initiated, it must eventually be finished.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that As long as the vehicle is in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as a lane change starts, the maneuver should eventually complete.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that In case the car remains in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that Whenever the vehicle stays in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as a lane change starts, it should eventually finish.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "First keep the lane, then turn on the left signal.", "gold": "F & KL F SL", "pred": "F & SL F KL"}
+{"natural": "Always ensure that In case a nearby side object is detected, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "First keep the lane, then change to the right lane.", "gold": "F & KL F LCR", "pred": "F & LCR F KL"}
+{"natural": "Always ensure that Whenever a side obstacle is close, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case the vehicle stays in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "First check the blind spot, then change to the left lane.", "gold": "F & CBS F LCL", "pred": "F & SL F CBS"}
+{"natural": "Always ensure that In case the vehicle is in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that If a close side object is detected, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case the car remains in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as a lane change is underway, it must eventually be finished.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that In case the car is in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that If the car remains in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "First keep the lane, then confirm a safe gap on the left.", "gold": "F & KL F SGL", "pred": "F & SGL F KL"}
+{"natural": "Always ensure that In case a close side object is detected, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that If the car is in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case the lane change begins, the maneuver should eventually complete.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "First change to the left lane, then turn on the left signal.", "gold": "F & LCL F SL", "pred": "F & LCR F SL"}
+{"natural": "Always ensure that When the car remains in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case the car is in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as a lane change is underway, the maneuver should eventually complete.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "First change to the left lane, then confirm a safe gap on the right.", "gold": "F & LCL F SGR", "pred": "F & LCR F SGR"}
+{"natural": "Always ensure that If a side obstacle is close, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Before you change to the right lane, check the mirrors and the blind spot.", "gold": "G | ! LCR & CM CBS", "pred": "F & SR F CBS"}
+{"natural": "Always ensure that When the car is in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that If the car remains in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that Whenever a side obstacle is close, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case a lane change is underway, it must eventually finish.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that When a close side object is detected, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that Whenever the vehicle is in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "First check the blind spot, then confirm a safe gap on the left.", "gold": "F & CBS F SGL", "pred": "F & SGL F CBS"}
+{"natural": "Always ensure that In case the lane change begins, it must eventually be finished.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that Whenever the vehicle stays in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as a side obstacle is close, never start a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case the vehicle remains in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case a lane change is underway, the maneuver should eventually complete.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "First check the mirrors, then confirm a safe gap on the right.", "gold": "F & CM F SGR", "pred": "F & SGR F CM"}
+{"natural": "Always ensure that In case a lane change starts, it should eventually finish.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that As long as a lane change is started, it must eventually be finished.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that When a nearby side object is detected, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that If the vehicle remains in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case a side object is close, never start a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "First check the blind spot, then confirm a safe gap on the right.", "gold": "F & CBS F SGR", "pred": "F & SGR F CBS"}
+{"natural": "Always ensure that If the car is in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that If the car remains in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that When the vehicle is in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as the vehicle is in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case a close side object is detected, do not start a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that When a side obstacle is close, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case the vehicle remains in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that When the vehicle stays in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "First keep the lane, then change to the left lane.", "gold": "F & KL F LCL", "pred": "F & LCR F KL"}
+{"natural": "Always ensure that Whenever a side object is close, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that When the vehicle remains in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that When the car is in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case the vehicle remains in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that If the vehicle stays in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case a lane change starts, it must eventually finish.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "First check the blind spot, then maintain a safe distance ahead.", "gold": "F & CBS F SGA", "pred": "F & SGA F CBS"}
+{"natural": "Always ensure that In case the vehicle stays in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that If a side obstacle is close, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that As long as the lane change begins, the lane change must eventually be completed.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that As long as a lane change is started, the maneuver should eventually complete.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that In case a lane change is underway, the lane change must eventually be completed.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that As long as a nearby side object is detected, do not start a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that As long as a close side object is detected, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case the vehicle is in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that If the vehicle stays in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that Whenever a close side object is detected, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case a side object is close, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case the car is in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that Whenever a close side object is detected, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that As long as a lateral hazard is close, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "First check the mirrors, then turn on the left signal.", "gold": "F & CM F SL", "pred": "F & SL F CM"}
+{"natural": "Always ensure that If the car is in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "First check the mirrors, then keep the lane.", "gold": "F & CM F KL", "pred": "F & SO F CM"}
+{"natural": "Always ensure that As long as the vehicle is in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as a nearby side object is detected, never start a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that As long as a lane change is underway, the lane change must eventually be completed.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that When a lateral hazard is close, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "First check the mirrors, then confirm a safe gap on the left.", "gold": "F & CM F SGL", "pred": "F & SGL F CM"}
+{"natural": "Always ensure that In case the vehicle is in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that When the vehicle is in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as a lateral hazard is close, never start a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that If the vehicle stays in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case a side object is close, do not start a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that Whenever a side object is close, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that As long as a lateral hazard is close, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that As long as the lane change begins, it should eventually finish.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that If the vehicle stays in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case the vehicle is in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "First change to the left lane, then check the blind spot.", "gold": "F & LCL F CBS", "pred": "F & SL F CBS"}
+{"natural": "Always ensure that When the car is in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as lane change is initiated, the lane change must eventually be completed.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that When the car remains in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that When a side object is close, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that As long as a side obstacle is close, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that In case the vehicle remains in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as lane change is initiated, it must eventually be finished.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "First check the mirrors, then change to the right lane.", "gold": "F & CM F LCR", "pred": "F & SR F CM"}
+{"natural": "Always ensure that As long as the vehicle remains in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "First change to the left lane, then change to the right lane.", "gold": "F & LCL F LCR", "pred": "F & LCR F LCL"}
+{"natural": "Always ensure that When the vehicle is in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that Whenever the vehicle remains in a lane, the lateral offset stays below half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case lane change is initiated, the lane change must eventually be completed.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "First change to the left lane, then confirm a safe gap on the left.", "gold": "F & LCL F SGL", "pred": "F & LCR F SGL"}
+{"natural": "Always ensure that Whenever the vehicle remains in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as a side object is close, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that When a lateral hazard is close, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that Whenever the car remains in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that Whenever the vehicle stays in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that When a close side object is detected, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "First check the mirrors, then stay within the speed limit.", "gold": "F & CM F SWL", "pred": "F & LCR F SWL"}
+{"natural": "Always ensure that In case a close side object is detected, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that As long as the vehicle is in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case a lane change is underway, it should eventually finish.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "First check the mirrors, then turn on the right signal.", "gold": "F & CM F SR", "pred": "F & SR F CM"}
+{"natural": "First check the mirrors, then maintain a safe distance ahead.", "gold": "F & CM F SGA", "pred": "F & SGA F CM"}
+{"natural": "Always ensure that If the vehicle is in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case the car remains in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "First keep the lane, then confirm a safe gap on the right.", "gold": "F & KL F SGR", "pred": "F & SGR F KL"}
+{"natural": "Before you change to the left lane, check the mirrors and the blind spot.", "gold": "G | ! LCL & CM CBS", "pred": "F & SL F CBS"}
+{"natural": "Always ensure that As long as a lane change starts, it must eventually be finished.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that In case lane change is initiated, it should eventually finish.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "Always ensure that As long as the lane change begins, it must eventually be finished.", "gold": "G | ! SLC F LCF", "pred": "G | ! SLC F LCF"}
+{"natural": "First change to the left lane, then maintain a safe distance ahead.", "gold": "F & LCL F SGA", "pred": "F & LCR F SGA"}
+{"natural": "Always ensure that In case a lateral hazard is close, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that As long as a side obstacle is close, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "First check the blind spot, then turn on the right signal.", "gold": "F & CBS F SR", "pred": "F & SR F CBS"}
+{"natural": "Always ensure that Whenever the vehicle remains in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as a side object is close, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that If the vehicle is in a lane, the lateral distance remains less than half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that If a lateral hazard is close, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "First change to the right lane, then check the blind spot.", "gold": "F & LCR F CBS", "pred": "F & SR F CBS"}
+{"natural": "Always ensure that When a side object is close, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that When the vehicle stays in a lane, the lateral distance stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that If a side object is close, do not initiate a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that Whenever a nearby side object is detected, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that Whenever the vehicle stays in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case a side obstacle is close, avoid starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that When the vehicle is in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that In case a side object is close, refrain from starting a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "Always ensure that When the vehicle stays in a lane, the lateral distance must be under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that Whenever the car is in a lane, the lateral position stays under half the lane width.", "gold": "G | ! IL LD < LW / 2", "pred": "G | ! IL LD < LW / 2"}
+{"natural": "Always ensure that As long as a close side object is detected, never start a lane change.", "gold": "G | ! SOC ! SLC", "pred": "G | ! SOC ! SLC"}
+{"natural": "First keep the lane, then turn on the right signal.", "gold": "F & KL F SR", "pred": "F & SR F KL"}

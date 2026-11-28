@@ -1,0 +1,302 @@
+{"natural": "Always ensure that Whenever parking mode is enabled, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that When parking mode is enabled, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is active and a side object is close, do not apply acceleration.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that In case the system is in parking mode, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that If parking mode is enabled, avoid high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Center the wheel after reversing.", "gold": "F & REV F CW", "pred": "F & STL F CW"}
+{"natural": "Always ensure that As long as parking mode is active and a lateral object is close, refrain from accelerating.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that If the system is in parking mode, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that Whenever parking mode is on, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is active, avoid high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that When parking mode is active, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is enabled, avoid high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that When parking mode is enabled, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is active with a nearby side object, do not apply acceleration.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that If the vehicle is in parking mode, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that When the system is in parking mode, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that If parking mode is enabled, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that When the vehicle is in parking mode, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is active and a side object is nearby, never accelerate.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that As long as the vehicle is in parking mode, do not use high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that When parking mode is enabled, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "If parking mode is active and a lead vehicle is present, never accelerate.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that As long as parking mode is active and a side object is close, do not apply acceleration.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that If parking mode is active, do not apply high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that Whenever parking mode is on, do not apply high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that When parking mode is active, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is on, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is active with a nearby side object, avoid accelerating.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that As long as parking mode is enabled, avoid high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as the system is in parking mode, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that When the system is in parking mode, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that When parking mode is active, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is active with a nearby side object, do not accelerate.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that If the vehicle is in parking mode, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is on, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is enabled, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that Whenever parking mode is enabled, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that Whenever parking mode is on, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that If the system is in parking mode, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that Whenever parking mode is on, avoid high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that When the system is in parking mode, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is on, do not apply high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "If parking mode is active and a lead vehicle is present, do not apply acceleration.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that When parking mode is on, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that When parking mode is active, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is active with a nearby side object, never accelerate.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that If parking mode is enabled, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is active and a lateral object is close, refrain from accelerating.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that In case the vehicle is in parking mode, do not use high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "If parking mode is active and a preceding vehicle is present, do not apply acceleration.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as parking mode is active, refrain from high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that If the system is in parking mode, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is active, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case the system is in parking mode, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as the system is in parking mode, refrain from high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "When parking mode is active and a preceding vehicle is present, never accelerate.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that Whenever parking mode is active, avoid high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as parking mode is on, avoid high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case parking mode is active, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is active and a side object is close, never accelerate.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "If parking mode is active with a vehicle ahead, do not apply acceleration.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that If parking mode is active, avoid high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as the vehicle is in parking mode, do not apply high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case parking mode is on, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case the vehicle is in parking mode, do not apply high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "If parking mode is active with a vehicle ahead, avoid accelerating.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that When the vehicle is in parking mode, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that When parking mode is active, avoid high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case parking mode is active and a side object is nearby, never accelerate.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that In case parking mode is on, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "When parking mode is active with a preceding vehicle, refrain from accelerating.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that As long as parking mode is active, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that When parking mode is enabled, avoid high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case parking mode is active, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "When parking mode is active with a vehicle ahead, never accelerate.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that As long as parking mode is enabled, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is active with a close side object, refrain from accelerating.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that If parking mode is enabled, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that If parking mode is on, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is active and a side object is close, do not accelerate.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "When parking mode is active and a preceding vehicle is present, do not apply acceleration.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that When parking mode is active, refrain from high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "If parking mode is active and a preceding vehicle is present, avoid accelerating.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that As long as the vehicle is in parking mode, never use high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "When parking mode is active and a preceding vehicle is present, do not accelerate.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that As long as parking mode is active, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is enabled, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that When parking mode is active, do not apply high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case the system is in parking mode, avoid high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case parking mode is enabled, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case the system is in parking mode, do not use high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as parking mode is active with a close side object, avoid accelerating.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that If parking mode is on, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "If parking mode is active and a lead vehicle is present, avoid accelerating.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that In case parking mode is on, refrain from high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that If parking mode is active, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is on, never use high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that When parking mode is on, refrain from high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "If parking mode is active with a preceding vehicle, refrain from accelerating.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that In case parking mode is on, avoid high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as parking mode is active and a side object is close, refrain from accelerating.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that In case parking mode is active, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is on, do not use high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case the system is in parking mode, never use high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case parking mode is active, refrain from high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "First center the wheel, then slow down.", "gold": "F & CW F DEC", "pred": "F & DEC F CW"}
+{"natural": "When parking mode is active with a vehicle ahead, refrain from accelerating.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that Whenever the system is in parking mode, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that If the vehicle is in parking mode, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "If parking mode is active with a preceding vehicle, do not accelerate.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that Whenever the vehicle is in parking mode, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "If parking mode is active and a preceding vehicle is present, never accelerate.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "First reverse, then center the wheel.", "gold": "F & REV F CW", "pred": "F & STL F CW"}
+{"natural": "Always ensure that As long as parking mode is active and a side object is nearby, refrain from accelerating.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that In case the vehicle is in parking mode, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is active and a side object is nearby, do not apply acceleration.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that In case parking mode is enabled, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is active with a close side object, never accelerate.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that Whenever parking mode is on, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "When parking mode is active with a preceding vehicle, never accelerate.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that If parking mode is enabled, do not apply high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that Whenever the system is in parking mode, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is active, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as the vehicle is in parking mode, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that When parking mode is on, avoid high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that Whenever parking mode is active, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "If parking mode is active with a preceding vehicle, avoid accelerating.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that In case parking mode is active and a side object is nearby, do not accelerate.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that In case parking mode is active, do not apply high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "When parking mode is active with a vehicle ahead, do not apply acceleration.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as parking mode is enabled, do not apply high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case parking mode is active and a side object is close, do not accelerate.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that When the vehicle is in parking mode, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that Whenever parking mode is active, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case the vehicle is in parking mode, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is active with a close side object, do not apply acceleration.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that As long as parking mode is active, do not apply high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case the system is in parking mode, refrain from high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as the system is in parking mode, avoid high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case parking mode is active, avoid high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that When the vehicle is in parking mode, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is active and a side object is nearby, do not accelerate.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that If parking mode is on, do not apply high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case the system is in parking mode, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is enabled, do not use high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as the vehicle is in parking mode, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is on, refrain from high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that Whenever parking mode is enabled, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that If parking mode is enabled, refrain from high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case parking mode is enabled, never use high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that When parking mode is on, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case the system is in parking mode, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that If the vehicle is in parking mode, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case the vehicle is in parking mode, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that If the system is in parking mode, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is on, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that Whenever parking mode is enabled, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "When parking mode is active with a vehicle ahead, do not accelerate.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that In case parking mode is active, never use high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "If parking mode is active and a vehicle is ahead, avoid accelerating.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that In case parking mode is active and a side object is nearby, avoid accelerating.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that In case parking mode is enabled, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "If parking mode is active and a preceding vehicle is present, do not accelerate.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that Whenever parking mode is active, refrain from high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case parking mode is active, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is active with a nearby side object, never accelerate.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that When parking mode is on, do not apply high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as parking mode is active and a lateral object is close, do not apply acceleration.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that In case parking mode is active and a lateral object is close, avoid accelerating.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "When parking mode is active with a preceding vehicle, avoid accelerating.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that As long as parking mode is enabled, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that Whenever the vehicle is in parking mode, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is active and a side object is close, avoid accelerating.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "When parking mode is active and a vehicle is ahead, do not apply acceleration.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that Whenever the system is in parking mode, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that If parking mode is active, refrain from high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that Whenever the vehicle is in parking mode, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "If parking mode is active and a vehicle is ahead, do not accelerate.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that If parking mode is on, refrain from high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "If parking mode is active with a vehicle ahead, refrain from accelerating.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that If parking mode is active, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case the vehicle is in parking mode, never use high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case the vehicle is in parking mode, refrain from high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as parking mode is on, never use high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as the vehicle is in parking mode, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that If the vehicle is in parking mode, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "When parking mode is active and a vehicle is ahead, do not accelerate.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that As long as parking mode is active with a nearby side object, refrain from accelerating.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that Whenever parking mode is enabled, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as the system is in parking mode, do not use high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case the vehicle is in parking mode, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is active and a lateral object is close, never accelerate.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "If parking mode is active with a preceding vehicle, never accelerate.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that When parking mode is enabled, refrain from high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as the vehicle is in parking mode, refrain from high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case parking mode is active with a nearby side object, do not accelerate.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that If parking mode is on, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that When parking mode is on, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "If parking mode is active and a vehicle is ahead, do not apply acceleration.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that If parking mode is active, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case the system is in parking mode, do not apply high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as parking mode is active, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that When parking mode is enabled, do not apply high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as the system is in parking mode, do not apply high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as parking mode is active and a side object is nearby, avoid accelerating.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that As long as parking mode is enabled, refrain from high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as parking mode is on, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "When parking mode is active and a vehicle is ahead, avoid accelerating.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as the system is in parking mode, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as the vehicle is in parking mode, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case the vehicle is in parking mode, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case the system is in parking mode, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that When parking mode is enabled, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that Whenever the system is in parking mode, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "When parking mode is active and a vehicle is ahead, refrain from accelerating.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case parking mode is on, do not apply high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case parking mode is active and a side object is nearby, do not apply acceleration.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that As long as parking mode is on, do not use high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case parking mode is active with a close side object, avoid accelerating.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that Whenever parking mode is enabled, do not apply high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as parking mode is enabled, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is active, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that If parking mode is active, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that When parking mode is enabled, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that Whenever parking mode is on, refrain from high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as the system is in parking mode, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that Whenever parking mode is enabled, refrain from high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that Whenever parking mode is active, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case the vehicle is in parking mode, avoid high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "First center the wheel, then finish parking.", "gold": "F & CW F PC", "pred": "F & PC F CW"}
+{"natural": "Always ensure that As long as the system is in parking mode, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "When parking mode is active and a preceding vehicle is present, avoid accelerating.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that If parking mode is enabled, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as the vehicle is in parking mode, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is active with a close side object, do not accelerate.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that As long as parking mode is active with a nearby side object, avoid accelerating.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "If parking mode is active with a preceding vehicle, do not apply acceleration.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that If parking mode is enabled, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that Whenever parking mode is on, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is active and a side object is close, refrain from accelerating.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that As long as parking mode is active and a lateral object is close, avoid accelerating.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that As long as parking mode is active with a close side object, refrain from accelerating.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that Whenever the vehicle is in parking mode, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that If the system is in parking mode, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as the system is in parking mode, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that When the system is in parking mode, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that When parking mode is on, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "If parking mode is active and a lead vehicle is present, refrain from accelerating.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case parking mode is on, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is enabled, do not apply high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that Whenever the vehicle is in parking mode, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that If parking mode is on, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that Whenever parking mode is active, do not apply high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that If parking mode is active, keep speed at most 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is active with a nearby side object, do not apply acceleration.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "When parking mode is active with a preceding vehicle, do not accelerate.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that When the vehicle is in parking mode, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "If parking mode is active and a lead vehicle is present, do not accelerate.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that In case parking mode is active and a lateral object is close, do not apply acceleration.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that When parking mode is active, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is active and a lateral object is close, never accelerate.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "If parking mode is active and a vehicle is ahead, refrain from accelerating.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case parking mode is on, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that If parking mode is on, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is active, never use high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as parking mode is active, do not use high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that Whenever parking mode is active, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is active and a side object is nearby, refrain from accelerating.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "First center the wheel, then reverse.", "gold": "F & CW F REV", "pred": "F & CW F STL"}
+{"natural": "Always ensure that Whenever parking mode is enabled, avoid high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as the vehicle is in parking mode, avoid high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that Whenever the system is in parking mode, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "If parking mode is active and a vehicle is ahead, never accelerate.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "If parking mode is active and a preceding vehicle is present, refrain from accelerating.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that If parking mode is on, avoid high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that When parking mode is on, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "When parking mode is active and a preceding vehicle is present, refrain from accelerating.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "When parking mode is active and a vehicle is ahead, never accelerate.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that As long as parking mode is on, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that As long as parking mode is enabled, never use high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as parking mode is on, limit speed to 5 or less.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "If parking mode is active with a vehicle ahead, never accelerate.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that When the system is in parking mode, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is active and a lateral object is close, do not accelerate.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "If parking mode is active with a vehicle ahead, do not accelerate.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that As long as parking mode is enabled, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is enabled, do not use high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case parking mode is enabled, refrain from high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that As long as parking mode is active and a lateral object is close, do not accelerate.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "When parking mode is active with a preceding vehicle, do not apply acceleration.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case parking mode is active and a side object is close, avoid accelerating.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that In case parking mode is active with a nearby side object, refrain from accelerating.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that In case parking mode is active with a close side object, never accelerate.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that In case parking mode is enabled, keep speed at or below 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that Whenever parking mode is active, keep speed no greater than 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is active and a side object is close, never accelerate.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that As long as parking mode is active with a close side object, do not apply acceleration.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "Always ensure that As long as the system is in parking mode, never use high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that In case parking mode is active, do not use high acceleration.", "gold": "G | ! PM ! HAI", "pred": "G | ! PM ! HAI"}
+{"natural": "Always ensure that Whenever parking mode is on, keep speed under or equal to 5.", "gold": "G | ! PM OS <= 5", "pred": "G | ! PM OS <= 5"}
+{"natural": "Always ensure that In case parking mode is active with a close side object, do not accelerate.", "gold": "G | ! & PM SOC ! AI", "pred": "G | ! & PM SOC ! AI"}
+{"natural": "When parking mode is active with a vehicle ahead, avoid accelerating.", "gold": "G | ! & PM PP ! AI", "pred": "G | ! & PM SOC ! AI"}

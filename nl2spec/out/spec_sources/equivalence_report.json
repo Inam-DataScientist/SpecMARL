@@ -1,0 +1,82 @@
+{
+ "retrieval": {
+  "R1": true,
+  "R2": true,
+  "R3": true,
+  "R4": true,
+  "R6": true,
+  "R5": true,
+  "C1": true,
+  "C2": true
+ },
+ "mut_k1_r0": {
+  "R1": true,
+  "R2": true,
+  "R3": true,
+  "R4": true,
+  "R6": true,
+  "R5": true,
+  "C1": false,
+  "C2": true
+ },
+ "mut_k1_r1": {
+  "R1": true,
+  "R2": true,
+  "R3": false,
+  "R4": true,
+  "R6": true,
+  "R5": true,
+  "C1": true,
+  "C2": true
+ },
+ "mut_k1_r2": {
+  "R1": false,
+  "R2": true,
+  "R3": true,
+  "R4": true,
+  "R6": true,
+  "R5": true,
+  "C1": true,
+  "C2": true
+ },
+ "mut_k2_r0": {
+  "R1": true,
+  "R2": false,
+  "R3": true,
+  "R4": true,
+  "R6": true,
+  "R5": true,
+  "C1": false,
+  "C2": true
+ },
+ "mut_k2_r1": {
+  "R1": true,
+  "R2": true,
+  "R3": true,
+  "R4": true,
+  "R6": true,
+  "R5": false,
+  "C1": true,
+  "C2": false
+ },
+ "mut_k2_r2": {
+  "R1": false,
+  "R2": true,
+  "R3": true,
+  "R4": true,
+  "R6": false,
+  "R5": true,
+  "C1": true,
+  "C2": true
+ },
+ "bart": {
+  "R1": true,
+  "R2": true,
+  "R3": true,
+  "R4": true,
+  "R6": true,
+  "R5": true,
+  "C1": true,
+  "C2": true
+ }
+}

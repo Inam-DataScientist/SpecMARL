@@ -1,0 +1,232 @@
+{"natural": "Safety rule - Being on the on-ramp near its end is not allowed.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "The automated vehicle must comply: a lag vehicle must yield to a merging automated vehicle within one second.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "At every time step, whenever the vehicle is faster than the target speed, never press the accelerator.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "At every time step, it is forbidden that vehicle i and vehicle j both start a lane change into the same target lane while near each other.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "When time to collision falls below its threshold, braking must begin within two steps unless the risk disappears.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "The automated vehicle must comply: a lane change must not be started while an object is close on that side.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Requirement: Do not be on the ramp when the end of the ramp is near.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "Always ensure that the vehicle must have left the acceleration lane before reaching its end.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "At every time step, whenever a leading vehicle exists and the headway is below the minimum, never accelerate.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "It is mandatory that nearby automated cars must never begin changing into the same lane simultaneously.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "Requirement: A critical time-to-collision must be answered by braking within one second or by the hazard clearing.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "At every time step, whenever TTC is critical, within two steps the vehicle brakes or TTC is no longer critical.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "The automated vehicle must comply: if the own speed is greater than the target speed, acceleration is forbidden.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "Safety rule - Do not speed up while following a preceding vehicle closer than the minimum time gap.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "Make sure that a critical time-to-collision must be answered by braking within one second or by the hazard clearing.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "If time to collision becomes critical, the vehicle must start braking within two decision steps.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "Make sure that when a ramp vehicle asks to merge and this car is its lag vehicle without a sufficient gap, it must brake within two steps unless the gap becomes sufficient or the request ends.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "It is mandatory that the vehicle must have left the acceleration lane before reaching its end.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "Safety rule - Whenever a leading vehicle exists and the headway is below the minimum, never accelerate.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "It is mandatory that acceleration must not be applied when the vehicle exceeds the target speed.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "Always ensure that the vehicle shall never stay in the merging lane close to its end.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "Safety rule - The vehicle shall never stay in the merging lane close to its end.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "Always ensure that nearby automated cars must never begin changing into the same lane simultaneously.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "Whenever the vehicle is faster than the target speed, never press the accelerator.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "At every time step, never accelerate if the time headway to the car ahead is shorter than the minimum.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "Whenever a leading vehicle exists and the headway is below the minimum, never accelerate.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "Always ensure that it is forbidden that vehicle i and vehicle j both start a lane change into the same target lane while near each other.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "Safety rule - If a merging automated vehicle requests a gap and the lag vehicle has none, the lag vehicle brakes within two steps or the gap opens or the request stops.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "Requirement: A lag vehicle must yield to a merging automated vehicle within one second.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "It is mandatory that when a ramp vehicle asks to merge and this car is its lag vehicle without a sufficient gap, it must brake within two steps unless the gap becomes sufficient or the request ends.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "Make sure that whenever TTC is critical, within two steps the vehicle brakes or TTC is no longer critical.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "It is mandatory that do not speed up while following a preceding vehicle closer than the minimum time gap.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "The automated vehicle must comply: when a ramp vehicle asks to merge and this car is its lag vehicle without a sufficient gap, it must brake within two steps unless the gap becomes sufficient or the request ends.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "Requirement: When time to collision falls below its threshold, braking must begin within two steps unless the risk disappears.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "At every time step, nearby automated cars must never begin changing into the same lane simultaneously.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "Safety rule - A lane change must not be started while an object is close on that side.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Whenever the side zone is occupied, the vehicle shall not start changing lanes.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Make sure that when time to collision falls below its threshold, braking must begin within two steps unless the risk disappears.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "At every time step, if the own speed is greater than the target speed, acceleration is forbidden.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "Always ensure that never accelerate while driving above the speed limit.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "Requirement: Whenever TTC is critical, within two steps the vehicle brakes or TTC is no longer critical.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "Requirement: Never begin a lane change into a lane whose blind-spot zone is occupied.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Always ensure that whenever a leading vehicle exists and the headway is below the minimum, never accelerate.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "Requirement: If the own speed is greater than the target speed, acceleration is forbidden.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "Always ensure that acceleration must not be applied when the vehicle exceeds the target speed.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "It is mandatory that a lag vehicle must yield to a merging automated vehicle within one second.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "Nearby automated cars must never begin changing into the same lane simultaneously.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "It is mandatory that do not initiate a lane change toward a side whose blind spot is occupied.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Make sure that whenever the side zone is occupied, the vehicle shall not start changing lanes.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Make sure that it is forbidden that vehicle i and vehicle j both start a lane change into the same target lane while near each other.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "Make sure that two close automated vehicles must not simultaneously begin lane changes toward the same lane.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "Always ensure that do not initiate a lane change toward a side whose blind spot is occupied.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Requirement: Whenever the vehicle is faster than the target speed, never press the accelerator.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "At every time step, a lag vehicle has to start braking within one second after a merge request, unless the gap is already enough or the request is withdrawn.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "Requirement: Never accelerate while driving above the speed limit.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "It is mandatory that whenever the vehicle is faster than the target speed, never press the accelerator.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "Safety rule - If a vehicle is close in the adjacent lane, refrain from changing into that lane.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Do not be on the ramp when the end of the ramp is near.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "At every time step, do not speed up while following a preceding vehicle closer than the minimum time gap.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "Requirement: Whenever a leading vehicle exists and the headway is below the minimum, never accelerate.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "Safety rule - When time to collision falls below its threshold, braking must begin within two steps unless the risk disappears.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "The automated vehicle must comply: do not be on the ramp when the end of the ramp is near.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "Always ensure that a lag vehicle must yield to a merging automated vehicle within one second.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "Do not speed up while following a preceding vehicle closer than the minimum time gap.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "At every time step, do not initiate a lane change toward a side whose blind spot is occupied.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "It is mandatory that if time to collision becomes critical, the vehicle must start braking within two decision steps.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "Always ensure that two close automated vehicles must not simultaneously begin lane changes toward the same lane.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "Requirement: If a vehicle is close in the adjacent lane, refrain from changing into that lane.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Requirement: Never let two nearby automated cars initiate lane changes into one target lane at once.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "Make sure that acceleration must not be applied when the vehicle exceeds the target speed.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "Make sure that a lag vehicle has to start braking within one second after a merge request, unless the gap is already enough or the request is withdrawn.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "Safety rule - Two close automated vehicles must not simultaneously begin lane changes toward the same lane.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "Requirement: Two close automated vehicles must not simultaneously begin lane changes toward the same lane.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "Whenever TTC is critical, within two steps the vehicle brakes or TTC is no longer critical.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "At every time step, acceleration must not be applied when the vehicle exceeds the target speed.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "It is mandatory that being on the on-ramp near its end is not allowed.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "Safety rule - Do not initiate a lane change toward a side whose blind spot is occupied.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Make sure that if a merging automated vehicle requests a gap and the lag vehicle has none, the lag vehicle brakes within two steps or the gap opens or the request stops.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "It is mandatory that never let two nearby automated cars initiate lane changes into one target lane at once.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "At every time step, if a vehicle is close in the adjacent lane, refrain from changing into that lane.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Make sure that do not initiate a lane change toward a side whose blind spot is occupied.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "It is mandatory that never accelerate while driving above the speed limit.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "Always ensure that a lag vehicle has to start braking within one second after a merge request, unless the gap is already enough or the request is withdrawn.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "Safety rule - Never begin a lane change into a lane whose blind-spot zone is occupied.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Safety rule - A lag vehicle must yield to a merging automated vehicle within one second.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "At every time step, a lane change must not be started while an object is close on that side.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Make sure that do not speed up while following a preceding vehicle closer than the minimum time gap.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "The automated vehicle must comply: whenever the side zone is occupied, the vehicle shall not start changing lanes.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "The automated vehicle must comply: do not initiate a lane change toward a side whose blind spot is occupied.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Make sure that do not be on the ramp when the end of the ramp is near.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "Always ensure that when a ramp vehicle asks to merge and this car is its lag vehicle without a sufficient gap, it must brake within two steps unless the gap becomes sufficient or the request ends.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "The automated vehicle must comply: whenever the vehicle is faster than the target speed, never press the accelerator.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "It is mandatory that it is forbidden that vehicle i and vehicle j both start a lane change into the same target lane while near each other.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "Safety rule - If time to collision becomes critical, the vehicle must start braking within two decision steps.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "The automated vehicle must comply: nearby automated cars must never begin changing into the same lane simultaneously.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "It is mandatory that if a vehicle is close in the adjacent lane, refrain from changing into that lane.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "It is mandatory that never accelerate if the time headway to the car ahead is shorter than the minimum.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "Always ensure that whenever the vehicle is faster than the target speed, never press the accelerator.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "The automated vehicle must comply: if a merging automated vehicle requests a gap and the lag vehicle has none, the lag vehicle brakes within two steps or the gap opens or the request stops.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "Safety rule - Whenever the vehicle is faster than the target speed, never press the accelerator.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "Safety rule - Nearby automated cars must never begin changing into the same lane simultaneously.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "The automated vehicle must comply: if there is a car ahead and the time gap is too small, the vehicle must not accelerate.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "At every time step, never let two nearby automated cars initiate lane changes into one target lane at once.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "Make sure that if the own speed is greater than the target speed, acceleration is forbidden.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "Always ensure that if the own speed is greater than the target speed, acceleration is forbidden.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "At every time step, when time to collision falls below its threshold, braking must begin within two steps unless the risk disappears.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "The automated vehicle must comply: being on the on-ramp near its end is not allowed.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "Safety rule - Never accelerate while driving above the speed limit.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "Always ensure that if time to collision becomes critical, the vehicle must start braking within two decision steps.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "Requirement: Never accelerate if the time headway to the car ahead is shorter than the minimum.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "It is mandatory that if there is a car ahead and the time gap is too small, the vehicle must not accelerate.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "Requirement: The vehicle shall never stay in the merging lane close to its end.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "At every time step, if time to collision becomes critical, the vehicle must start braking within two decision steps.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "It is mandatory that a lane change must not be started while an object is close on that side.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "It is mandatory that a lag vehicle has to start braking within one second after a merge request, unless the gap is already enough or the request is withdrawn.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "It is mandatory that whenever TTC is critical, within two steps the vehicle brakes or TTC is no longer critical.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "Requirement: When a ramp vehicle asks to merge and this car is its lag vehicle without a sufficient gap, it must brake within two steps unless the gap becomes sufficient or the request ends.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "Requirement: Acceleration must not be applied when the vehicle exceeds the target speed.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "Never let two nearby automated cars initiate lane changes into one target lane at once.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "At every time step, if a merging automated vehicle requests a gap and the lag vehicle has none, the lag vehicle brakes within two steps or the gap opens or the request stops.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "The automated vehicle must comply: never accelerate while driving above the speed limit.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "Make sure that if there is a car ahead and the time gap is too small, the vehicle must not accelerate.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "Safety rule - Acceleration must not be applied when the vehicle exceeds the target speed.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "The automated vehicle must comply: if time to collision becomes critical, the vehicle must start braking within two decision steps.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "It is mandatory that when time to collision falls below its threshold, braking must begin within two steps unless the risk disappears.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "Always ensure that do not speed up while following a preceding vehicle closer than the minimum time gap.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "Always ensure that being on the on-ramp near its end is not allowed.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "Make sure that the vehicle shall never stay in the merging lane close to its end.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "Always ensure that if a vehicle is close in the adjacent lane, refrain from changing into that lane.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "It is mandatory that whenever the side zone is occupied, the vehicle shall not start changing lanes.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Always ensure that whenever the side zone is occupied, the vehicle shall not start changing lanes.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "It is mandatory that never begin a lane change into a lane whose blind-spot zone is occupied.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Always ensure that never begin a lane change into a lane whose blind-spot zone is occupied.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Always ensure that a critical time-to-collision must be answered by braking within one second or by the hazard clearing.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "It is mandatory that two close automated vehicles must not simultaneously begin lane changes toward the same lane.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "If a vehicle is close in the adjacent lane, refrain from changing into that lane.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "At every time step, do not be on the ramp when the end of the ramp is near.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "Make sure that being on the on-ramp near its end is not allowed.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "Make sure that whenever the vehicle is faster than the target speed, never press the accelerator.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "The vehicle shall never stay in the merging lane close to its end.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "At every time step, being on the on-ramp near its end is not allowed.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "When a ramp vehicle asks to merge and this car is its lag vehicle without a sufficient gap, it must brake within two steps unless the gap becomes sufficient or the request ends.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "It is mandatory that if a merging automated vehicle requests a gap and the lag vehicle has none, the lag vehicle brakes within two steps or the gap opens or the request stops.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "Safety rule - Never let two nearby automated cars initiate lane changes into one target lane at once.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "It is forbidden that vehicle i and vehicle j both start a lane change into the same target lane while near each other.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "Always ensure that never accelerate if the time headway to the car ahead is shorter than the minimum.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "It is mandatory that do not be on the ramp when the end of the ramp is near.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "Requirement: It is forbidden that vehicle i and vehicle j both start a lane change into the same target lane while near each other.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "The automated vehicle must comply: the vehicle must have left the acceleration lane before reaching its end.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "Two close automated vehicles must not simultaneously begin lane changes toward the same lane.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "Make sure that a lag vehicle must yield to a merging automated vehicle within one second.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "Make sure that a lane change must not be started while an object is close on that side.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "The automated vehicle must comply: never accelerate if the time headway to the car ahead is shorter than the minimum.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "Make sure that never let two nearby automated cars initiate lane changes into one target lane at once.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "Requirement: A lag vehicle has to start braking within one second after a merge request, unless the gap is already enough or the request is withdrawn.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "Requirement: A lane change must not be started while an object is close on that side.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Safety rule - A critical time-to-collision must be answered by braking within one second or by the hazard clearing.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "If a merging automated vehicle requests a gap and the lag vehicle has none, the lag vehicle brakes within two steps or the gap opens or the request stops.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "Always ensure that if there is a car ahead and the time gap is too small, the vehicle must not accelerate.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "At every time step, never begin a lane change into a lane whose blind-spot zone is occupied.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "The automated vehicle must comply: two close automated vehicles must not simultaneously begin lane changes toward the same lane.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "The automated vehicle must comply: when time to collision falls below its threshold, braking must begin within two steps unless the risk disappears.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "Requirement: The vehicle must have left the acceleration lane before reaching its end.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "At every time step, whenever the side zone is occupied, the vehicle shall not start changing lanes.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Safety rule - If the own speed is greater than the target speed, acceleration is forbidden.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "If the own speed is greater than the target speed, acceleration is forbidden.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "Always ensure that do not be on the ramp when the end of the ramp is near.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "Never accelerate while driving above the speed limit.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "Never begin a lane change into a lane whose blind-spot zone is occupied.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Requirement: If there is a car ahead and the time gap is too small, the vehicle must not accelerate.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "It is mandatory that if the own speed is greater than the target speed, acceleration is forbidden.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "Safety rule - If there is a car ahead and the time gap is too small, the vehicle must not accelerate.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "It is mandatory that a critical time-to-collision must be answered by braking within one second or by the hazard clearing.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "Safety rule - It is forbidden that vehicle i and vehicle j both start a lane change into the same target lane while near each other.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "Do not initiate a lane change toward a side whose blind spot is occupied.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Being on the on-ramp near its end is not allowed.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "Requirement: Nearby automated cars must never begin changing into the same lane simultaneously.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "It is mandatory that whenever a leading vehicle exists and the headway is below the minimum, never accelerate.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "Make sure that never begin a lane change into a lane whose blind-spot zone is occupied.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Requirement: Do not initiate a lane change toward a side whose blind spot is occupied.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "At every time step, the vehicle must have left the acceleration lane before reaching its end.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "Make sure that if a vehicle is close in the adjacent lane, refrain from changing into that lane.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Always ensure that if a merging automated vehicle requests a gap and the lag vehicle has none, the lag vehicle brakes within two steps or the gap opens or the request stops.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "Safety rule - Whenever TTC is critical, within two steps the vehicle brakes or TTC is no longer critical.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "Always ensure that when time to collision falls below its threshold, braking must begin within two steps unless the risk disappears.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "The automated vehicle must comply: a lag vehicle has to start braking within one second after a merge request, unless the gap is already enough or the request is withdrawn.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "Safety rule - The vehicle must have left the acceleration lane before reaching its end.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "At every time step, never accelerate while driving above the speed limit.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "Requirement: Being on the on-ramp near its end is not allowed.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "At every time step, the vehicle shall never stay in the merging lane close to its end.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "If there is a car ahead and the time gap is too small, the vehicle must not accelerate.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "Make sure that if time to collision becomes critical, the vehicle must start braking within two decision steps.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "The automated vehicle must comply: do not speed up while following a preceding vehicle closer than the minimum time gap.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "Safety rule - A lag vehicle has to start braking within one second after a merge request, unless the gap is already enough or the request is withdrawn.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "Make sure that the vehicle must have left the acceleration lane before reaching its end.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "A critical time-to-collision must be answered by braking within one second or by the hazard clearing.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "At every time step, if there is a car ahead and the time gap is too small, the vehicle must not accelerate.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "Make sure that nearby automated cars must never begin changing into the same lane simultaneously.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "The automated vehicle must comply: never begin a lane change into a lane whose blind-spot zone is occupied.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "The automated vehicle must comply: it is forbidden that vehicle i and vehicle j both start a lane change into the same target lane while near each other.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "Always ensure that a lane change must not be started while an object is close on that side.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Make sure that never accelerate if the time headway to the car ahead is shorter than the minimum.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "Safety rule - Whenever the side zone is occupied, the vehicle shall not start changing lanes.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "The automated vehicle must comply: the vehicle shall never stay in the merging lane close to its end.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "At every time step, two close automated vehicles must not simultaneously begin lane changes toward the same lane.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "The vehicle must have left the acceleration lane before reaching its end.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "Acceleration must not be applied when the vehicle exceeds the target speed.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "At every time step, a lag vehicle must yield to a merging automated vehicle within one second.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "It is mandatory that the vehicle shall never stay in the merging lane close to its end.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "A lane change must not be started while an object is close on that side.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Always ensure that never let two nearby automated cars initiate lane changes into one target lane at once.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "Safety rule - When a ramp vehicle asks to merge and this car is its lag vehicle without a sufficient gap, it must brake within two steps unless the gap becomes sufficient or the request ends.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "Never accelerate if the time headway to the car ahead is shorter than the minimum.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "Requirement: Whenever the side zone is occupied, the vehicle shall not start changing lanes.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Always ensure that whenever TTC is critical, within two steps the vehicle brakes or TTC is no longer critical.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "Make sure that never accelerate while driving above the speed limit.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "Safety rule - Do not be on the ramp when the end of the ramp is near.", "canonical": "G ! & ONR REN", "req": "R5"}
+{"natural": "Requirement: Do not speed up while following a preceding vehicle closer than the minimum time gap.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "The automated vehicle must comply: a critical time-to-collision must be answered by braking within one second or by the hazard clearing.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "Safety rule - Never accelerate if the time headway to the car ahead is shorter than the minimum.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "At every time step, when a ramp vehicle asks to merge and this car is its lag vehicle without a sufficient gap, it must brake within two steps unless the gap becomes sufficient or the request ends.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "A lag vehicle must yield to a merging automated vehicle within one second.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "Make sure that whenever a leading vehicle exists and the headway is below the minimum, never accelerate.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "At every time step, a critical time-to-collision must be answered by braking within one second or by the hazard clearing.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "The automated vehicle must comply: whenever TTC is critical, within two steps the vehicle brakes or TTC is no longer critical.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "The automated vehicle must comply: acceleration must not be applied when the vehicle exceeds the target speed.", "canonical": "G | ! OS > TS ! AI", "req": "R2"}
+{"natural": "The automated vehicle must comply: if a vehicle is close in the adjacent lane, refrain from changing into that lane.", "canonical": "G | ! SOC ! SLC", "req": "R1"}
+{"natural": "Requirement: If time to collision becomes critical, the vehicle must start braking within two decision steps.", "canonical": "G | ! TTC < TTCM F[2] | BR ! TTC < TTCM", "req": "R4"}
+{"natural": "Requirement: If a merging automated vehicle requests a gap and the lag vehicle has none, the lag vehicle brakes within two steps or the gap opens or the request stops.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}
+{"natural": "The automated vehicle must comply: never let two nearby automated cars initiate lane changes into one target lane at once.", "canonical": "G ! & & SLCI SLCJ STLN", "req": "C1"}
+{"natural": "The automated vehicle must comply: whenever a leading vehicle exists and the headway is below the minimum, never accelerate.", "canonical": "G | ! & PP TG < MTG ! AI", "req": "R3"}
+{"natural": "A lag vehicle has to start braking within one second after a merge request, unless the gap is already enough or the request is withdrawn.", "canonical": "G | ! & & MRQJ LAGIJ ! GOKIJ F[2] | | BRI GOKIJ ! MRQJ", "req": "C2"}

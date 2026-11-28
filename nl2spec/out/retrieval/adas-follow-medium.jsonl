@@ -1,0 +1,290 @@
+{"natural": "Always ensure that As long as a vehicle ahead is present and the time gap is below the minimum, do not accelerate.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that As long as own speed exceeds the target speed, never accelerate.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case a preceding vehicle exists and the time gap is below the minimum, never accelerate.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "When a preceding vehicle is present, eventually achieve the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "If a preceding vehicle exists, eventually attain the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that When own speed exceeds the target speed, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that Whenever own speed exceeds the target speed, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "In case a lead vehicle is present, eventually achieve the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that In case there is a vehicle ahead and the time gap is below the minimum, avoid accelerating.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Whenever a vehicle ahead is present, eventually attain the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that As long as a lead vehicle is present, keep the headway above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "In case a lead vehicle is present, eventually match the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that If the vehicle speed is higher than the target, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "When a preceding vehicle exists, eventually reach the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that If own speed exceeds the target speed, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case there is a vehicle ahead, keep the time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "If a preceding vehicle exists, eventually achieve the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Do not exceed the speed limit while following.", "gold": "G SWL", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that In case there is a vehicle ahead, keep the headway above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that Whenever own speed is above the target speed, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case the vehicle speed exceeds the target, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "When a lead vehicle is present, eventually achieve the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that As long as a preceding vehicle exists and the time gap is below the minimum, do not accelerate.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that In case own speed is above the target speed, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case a lead vehicle is present, maintain the headway above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as own speed exceeds the target speed, do not accelerate.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case a preceding vehicle is present, maintain the time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as a lead vehicle is present and the time gap is below the minimum, never accelerate.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that As long as a vehicle ahead is present and the time gap is below the minimum, never accelerate.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that As long as a vehicle ahead is present, keep the following time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "In case a preceding vehicle is present, eventually reach the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that In case a preceding vehicle exists, maintain the headway above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as a lead vehicle is present and the time gap is below the minimum, avoid accelerating.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "First keep the lane, then match the speed of the lead vehicle.", "gold": "F & KL F MS", "pred": "G | ! PP F OS == TS"}
+{"natural": "In case a lead vehicle is present, eventually reach the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "If a lead vehicle is present, eventually achieve the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that When own speed is above the target speed, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "In case a lead vehicle is present, eventually attain the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "First increase speed, then maintain a safe distance.", "gold": "F & ACC F SGA", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "When a preceding vehicle is present, eventually attain the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that In case a vehicle ahead is present and the time gap is below the minimum, do not accelerate.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "When a vehicle ahead is present, eventually reach the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that As long as a preceding vehicle is present, maintain the headway above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as own speed exceeds the target speed, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as a preceding vehicle is present, keep the time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as a lead vehicle is present, maintain the headway above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "If a preceding vehicle exists, eventually reach the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that In case there is a vehicle ahead and the time gap is below the minimum, do not accelerate.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always maintain a safe distance.", "gold": "G SGA", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as the current speed is above the target, do not accelerate.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that When the vehicle speed is higher than the target, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "First enable adaptive cruise, then keep the lane.", "gold": "F & FA F KL", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as a preceding vehicle is present, maintain the time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as a vehicle ahead is present, keep the time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that In case the current speed is above the target, never accelerate.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as there is a vehicle ahead and the time gap is below the minimum, do not apply acceleration.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that In case a vehicle ahead is present and the time gap is below the minimum, avoid accelerating.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "In case a preceding vehicle is present, eventually match the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "In case there is a vehicle ahead, eventually match the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that As long as the vehicle speed is higher than the target, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as own speed is above the target speed, do not accelerate.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "First increase speed, then keep the lane.", "gold": "F & ACC F KL", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Whenever a lead vehicle is present, eventually achieve the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that As long as a preceding vehicle is present, keep the headway above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as a lead vehicle is present and the time gap is below the minimum, do not accelerate.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "First increase speed, then enable adaptive cruise.", "gold": "F & ACC F FA", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as the vehicle speed is higher than the target, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that If the vehicle speed is higher than the target, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Whenever a preceding vehicle is present, eventually achieve the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "First keep the lane, then increase speed.", "gold": "F & KL F ACC", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that In case a lead vehicle is present, keep the time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Match the lead vehicle speed before closing the gap.", "gold": "G | ! CG MS", "pred": "G | ! PP F OS == TS"}
+{"natural": "When a vehicle ahead is present, eventually achieve the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "First maintain a safe distance, then match the speed of the lead vehicle.", "gold": "F & SGA F MS", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that Whenever the vehicle speed is higher than the target, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "When there is a vehicle ahead, eventually attain the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that As long as the vehicle speed is higher than the target, never accelerate.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as own speed is above the target speed, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as own speed exceeds the target speed, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "In case a preceding vehicle is present, eventually achieve the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that As long as a lead vehicle is present and the time gap is below the minimum, do not apply acceleration.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that If own speed is above the target speed, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as there is a vehicle ahead and the time gap is below the minimum, refrain from accelerating.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "First keep the lane, then enable adaptive cruise.", "gold": "F & KL F FA", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that In case a preceding vehicle is present and the time gap is below the minimum, never accelerate.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that As long as a preceding vehicle exists and the time gap is below the minimum, do not apply acceleration.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that In case a preceding vehicle exists and the time gap is below the minimum, avoid accelerating.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that Whenever the current speed is above the target, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as a preceding vehicle is present, keep the following time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as a preceding vehicle is present and the time gap is below the minimum, do not apply acceleration.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "First reduce speed, then match the speed of the lead vehicle.", "gold": "F & DEC F MS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Whenever a preceding vehicle exists, eventually attain the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "If a preceding vehicle is present, eventually reach the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that In case the vehicle speed is higher than the target, never accelerate.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as a preceding vehicle is present and the time gap is below the minimum, refrain from accelerating.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that In case a lead vehicle is present and the time gap is below the minimum, avoid accelerating.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "First maintain a safe distance, then enable adaptive cruise.", "gold": "F & SGA F FA", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Whenever a vehicle ahead is present, eventually achieve the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that As long as the vehicle speed is higher than the target, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as there is a vehicle ahead and the time gap is below the minimum, avoid accelerating.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that Whenever the current speed is above the target, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case there is a vehicle ahead, keep the following time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "First keep the lane, then reduce speed.", "gold": "F & KL F DEC", "pred": "G | ! PP F OS == TS"}
+{"natural": "Whenever a lead vehicle is present, eventually attain the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that If own speed is above the target speed, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Whenever a preceding vehicle is present, eventually reach the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that As long as there is a vehicle ahead and the time gap is below the minimum, never accelerate.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that In case there is a vehicle ahead and the time gap is below the minimum, never accelerate.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that In case own speed is above the target speed, do not accelerate.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that If the vehicle speed exceeds the target, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "When a lead vehicle is present, eventually attain the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that If the current speed is above the target, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as the current speed is above the target, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Whenever a vehicle ahead is present, eventually reach the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that As long as a preceding vehicle exists, keep the following time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as there is a vehicle ahead, keep the headway above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as a vehicle ahead is present and the time gap is below the minimum, do not apply acceleration.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that As long as the vehicle speed is higher than the target, do not accelerate.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case a lead vehicle is present and the time gap is below the minimum, do not accelerate.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that In case a lead vehicle is present and the time gap is below the minimum, never accelerate.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Whenever a preceding vehicle exists, eventually achieve the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "First match the speed of the lead vehicle, then maintain a safe distance.", "gold": "F & MS F SGA", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that If own speed exceeds the target speed, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case own speed exceeds the target speed, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "First reduce speed, then increase speed.", "gold": "F & DEC F ACC", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as a lead vehicle is present, keep the following time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as a preceding vehicle exists, maintain the time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that In case a lead vehicle is present, maintain the time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that In case there is a vehicle ahead and the time gap is below the minimum, refrain from accelerating.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that As long as a vehicle ahead is present and the time gap is below the minimum, avoid accelerating.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that When the current speed is above the target, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "When a lead vehicle is present, eventually reach the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that As long as a preceding vehicle exists, maintain the headway above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as own speed exceeds the target speed, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case the vehicle speed exceeds the target, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case a vehicle ahead is present, maintain the time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that If the vehicle speed exceeds the target, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case the vehicle speed exceeds the target, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case a lead vehicle is present, keep the following time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that In case a lead vehicle is present, keep the headway above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that Whenever own speed exceeds the target speed, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as there is a vehicle ahead, keep the time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Whenever there is a vehicle ahead, eventually attain the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that In case a preceding vehicle is present, keep the following time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that Whenever the vehicle speed exceeds the target, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "If a preceding vehicle is present, eventually attain the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that As long as there is a vehicle ahead, keep the following time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that If own speed exceeds the target speed, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "First enable adaptive cruise, then match the speed of the lead vehicle.", "gold": "F & FA F MS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that In case a vehicle ahead is present and the time gap is below the minimum, refrain from accelerating.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that As long as a vehicle ahead is present, keep the headway above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that In case a preceding vehicle exists, maintain the time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that In case a vehicle ahead is present, keep the following time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that In case own speed exceeds the target speed, do not accelerate.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case a vehicle ahead is present, keep the headway above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that When the vehicle speed exceeds the target, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case the vehicle speed is higher than the target, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case a preceding vehicle is present and the time gap is below the minimum, do not apply acceleration.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "First maintain a safe distance, then increase speed.", "gold": "F & SGA F ACC", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that In case there is a vehicle ahead and the time gap is below the minimum, do not apply acceleration.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that If the current speed is above the target, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that When the current speed is above the target, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "First reduce speed, then keep the lane.", "gold": "F & DEC F KL", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as a preceding vehicle is present and the time gap is below the minimum, do not accelerate.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that When the vehicle speed exceeds the target, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case a preceding vehicle is present and the time gap is below the minimum, avoid accelerating.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "If the distance is too short, reduce speed.", "gold": "G | ! GTC DEC", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that Whenever the vehicle speed exceeds the target, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as a lead vehicle is present and the time gap is below the minimum, refrain from accelerating.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that As long as a preceding vehicle exists, keep the time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "In case there is a vehicle ahead, eventually reach the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that In case the vehicle speed exceeds the target, never accelerate.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as there is a vehicle ahead, maintain the time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that In case a preceding vehicle is present, maintain the headway above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that In case a vehicle ahead is present, keep the time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "First reduce speed, then enable adaptive cruise.", "gold": "F & DEC F FA", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case the vehicle speed exceeds the target, do not accelerate.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "If there is a vehicle ahead, eventually attain the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that In case a lead vehicle is present and the time gap is below the minimum, refrain from accelerating.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that In case own speed is above the target speed, never accelerate.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that If the vehicle speed exceeds the target, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "First increase speed, then match the speed of the lead vehicle.", "gold": "F & ACC F MS", "pred": "G | ! PP F OS == TS"}
+{"natural": "If a vehicle ahead is present, eventually attain the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "If there is a vehicle ahead, eventually achieve the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that As long as the current speed is above the target, never accelerate.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case a preceding vehicle exists and the time gap is below the minimum, do not accelerate.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "First match the speed of the lead vehicle, then keep the lane.", "gold": "F & MS F KL", "pred": "G | ! PP F OS == TS"}
+{"natural": "If a vehicle ahead is present, eventually achieve the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "In case a lead vehicle is present, eventually match target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that When the current speed is above the target, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case a preceding vehicle exists, keep the headway above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that In case the vehicle speed is higher than the target, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that When own speed is above the target speed, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case own speed exceeds the target speed, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case the current speed is above the target, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "First enable adaptive cruise, then maintain a safe distance.", "gold": "F & FA F SGA", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "When a preceding vehicle exists, eventually attain the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that When the vehicle speed exceeds the target, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case a preceding vehicle exists and the time gap is below the minimum, do not apply acceleration.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that If own speed is above the target speed, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case own speed is above the target speed, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that Whenever the vehicle speed exceeds the target, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "First match the speed of the lead vehicle, then increase speed.", "gold": "F & MS F ACC", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that In case a preceding vehicle exists and the time gap is below the minimum, refrain from accelerating.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that As long as the vehicle speed exceeds the target, do not accelerate.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "First enable adaptive cruise, then increase speed.", "gold": "F & FA F ACC", "pred": "G | ! PP F OS == TS"}
+{"natural": "Whenever a preceding vehicle is present, eventually attain the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that In case the current speed is above the target, do not accelerate.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that If the current speed is above the target, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case own speed exceeds the target speed, never accelerate.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that When own speed exceeds the target speed, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case a preceding vehicle is present and the time gap is below the minimum, do not accelerate.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that In case a preceding vehicle is present, keep the time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as there is a vehicle ahead and the time gap is below the minimum, do not accelerate.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that Whenever the current speed is above the target, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as a preceding vehicle is present and the time gap is below the minimum, never accelerate.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "First maintain a safe distance, then keep the lane.", "gold": "F & SGA F KL", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that In case the current speed is above the target, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "First enable adaptive cruise, then reduce speed.", "gold": "F & FA F DEC", "pred": "G | ! PP F OS == TS"}
+{"natural": "In case a preceding vehicle is present, eventually attain the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that In case own speed is above the target speed, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "When there is a vehicle ahead, eventually reach the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that In case a preceding vehicle exists, keep the following time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "First match the speed of the lead vehicle, then reduce speed.", "gold": "F & MS F DEC", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that In case a vehicle ahead is present, maintain the headway above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that In case the current speed is above the target, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "If a vehicle ahead is present, eventually reach the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Whenever a preceding vehicle exists, eventually reach the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that In case a preceding vehicle is present, keep the headway above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as the vehicle speed exceeds the target, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "If there is a vehicle ahead, eventually reach the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that When own speed exceeds the target speed, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as a lead vehicle is present, maintain the time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "When a preceding vehicle exists, eventually achieve the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that Whenever own speed is above the target speed, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as a preceding vehicle exists and the time gap is below the minimum, refrain from accelerating.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that As long as the current speed is above the target, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as a vehicle ahead is present, maintain the time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that Whenever the vehicle speed is higher than the target, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "When a preceding vehicle is present, eventually reach the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that In case a preceding vehicle exists, keep the time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "First match the speed of the lead vehicle, then enable adaptive cruise.", "gold": "F & MS F FA", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that In case there is a vehicle ahead, maintain the headway above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as the vehicle speed exceeds the target, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as the vehicle speed exceeds the target, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Whenever there is a vehicle ahead, eventually reach the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that As long as there is a vehicle ahead, maintain the headway above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as a vehicle ahead is present and the time gap is below the minimum, refrain from accelerating.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "If a preceding vehicle is present, eventually achieve the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "When there is a vehicle ahead, eventually achieve the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that As long as own speed is above the target speed, never accelerate.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "First keep the lane, then maintain a safe distance.", "gold": "F & KL F SGA", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as own speed is above the target speed, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "First increase speed, then reduce speed.", "gold": "F & ACC F DEC", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case own speed exceeds the target speed, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Whenever there is a vehicle ahead, eventually achieve the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that As long as a vehicle ahead is present, maintain the headway above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that In case the vehicle speed is higher than the target, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case there is a vehicle ahead, maintain the time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "If a lead vehicle is present, eventually attain the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "First maintain a safe distance, then reduce speed.", "gold": "F & SGA F DEC", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as a preceding vehicle exists and the time gap is below the minimum, never accelerate.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that In case a vehicle ahead is present and the time gap is below the minimum, never accelerate.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that Whenever own speed exceeds the target speed, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that Whenever own speed is above the target speed, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Whenever a lead vehicle is present, eventually reach the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that If the vehicle speed is higher than the target, refrain from accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that In case a preceding vehicle is present and the time gap is below the minimum, refrain from accelerating.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Keep the lane until a safe gap is restored, then accelerate.", "gold": "G & U KL SGA F ACC", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "When the lead vehicle brakes, reduce speed.", "gold": "G | ! LVB DEC", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that Whenever the vehicle speed is higher than the target, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as a preceding vehicle exists, keep the headway above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that As long as the current speed is above the target, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "First reduce speed, then maintain a safe distance.", "gold": "F & DEC F SGA", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "When a vehicle ahead is present, eventually attain the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "If a lead vehicle is present, eventually reach the target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "If adaptive cruise is active, maintain a safe distance.", "gold": "G | ! FA SGA", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that In case a lead vehicle is present and the time gap is below the minimum, do not apply acceleration.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that In case the vehicle speed is higher than the target, do not accelerate.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as a preceding vehicle exists and the time gap is below the minimum, avoid accelerating.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that When the vehicle speed is higher than the target, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "If the lead vehicle slows down, decelerate.", "gold": "G | ! LVS DEC", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that When the vehicle speed is higher than the target, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as own speed is above the target speed, avoid accelerating.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as a preceding vehicle is present and the time gap is below the minimum, avoid accelerating.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
+{"natural": "Always ensure that As long as the vehicle speed exceeds the target, never accelerate.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "In case a preceding vehicle is present, eventually match target speed.", "gold": "G | ! PP F OS == TS", "pred": "G | ! PP F OS == TS"}
+{"natural": "Always ensure that When own speed is above the target speed, do not apply acceleration.", "gold": "G | ! OS > TS ! AI", "pred": "G | ! OS > TS ! AI"}
+{"natural": "Always ensure that As long as a lead vehicle is present, keep the time gap above the minimum.", "gold": "G | ! PP ! TG < MTG", "pred": "G | ! PP ! TG < MTG"}
+{"natural": "Always ensure that In case a vehicle ahead is present and the time gap is below the minimum, do not apply acceleration.", "gold": "G | ! & PP TG < MTG ! AI", "pred": "G | ! & PP TG < MTG ! AI"}
