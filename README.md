@@ -165,20 +165,7 @@ run_all.sh      end-to-end pipeline
 | C1 | Two nearby AVs must not change into the same lane simultaneously | &check; |
 | C2 | The lag AV must yield to a merging AV within 1 s | &check; |
 
-## Citation
-
-If you use this code, please cite:
-
-```bibtex
-@article{wang2026specmarl,
-  title   = {Shielded Multi-Agent Reinforcement Learning from Natural-Language Traffic Rules for Cooperative Automated Driving},
-  author  = {Wang, KeMing and Bai, ShiBo},
-  journal = {IEEE Transactions on Intelligent Vehicles},
-  note    = {Under review},
-  year    = {2026}
-}
-```
 
 ## License
 
-Released under the [MIT License](LICENSE). Contact: KeMing Wang (kmwang@swjtu.edu.cn), Southwest Jiaotong University.
+Released under the [MIT License](LICENSE).
