@@ -1,13 +1,3 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
-title: "SpecMARL: Shielded Multi-Agent Reinforcement Learning from Natural-Language Traffic Rules"
-authors:
-  - family-names: Wang
-    given-names: KeMing
-    affiliation: Southwest Jiaotong University
-  - family-names: Bai
-    given-names: ShiBo
-    affiliation: Southwest Jiaotong University
 license: MIT
-repository-code: "https://github.com/Inam-DataScientist/SpecMARL"
 date-released: 2026-11-28
