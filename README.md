@@ -17,7 +17,7 @@
 
 **Natural-language traffic rules &rarr; temporal logic &rarr; automata &rarr; a provably correct coordinated shield + constrained MAPPO.**
 
-[Overview](#overview) &bull; [Results](#key-results) &bull; [Installation](#installation) &bull; [Quick start](#quick-start) &bull; [Reproduce the paper](#reproducing-the-paper) &bull; [Repository layout](#repository-layout) &bull; [Citation](#citation)
+[Overview](#overview) &bull; [Results](#key-results) &bull; [Installation](#installation) &bull; [Quick start](#quick-start) &bull; [Reproduce](#reproducing) &bull; [Repository layout](#repository-layout) &bull; [Citation](#citation)
 
 </div>
 
@@ -38,7 +38,7 @@ Automated vehicles must obey traffic rules that are written in natural language,
 
 ## Key results
 
-Held-out evaluation, 4 AVs among heterogeneous IDM/MOBIL human drivers, **5 seeds &times; 200 episodes** (full tables with 95% CIs in [`paper/tables`](paper/tables)).
+Held-out evaluation, 4 AVs among heterogeneous IDM/MOBIL human drivers, **5 seeds &times; 200 episodes** (full tables with 95% CIs in [`tables`](tables)).
 
 | Method | Highway viol. / at-fault (%) | Merge viol. / at-fault (%) | Stop&go viol. / at-fault (%) |
 |---|:---:|:---:|:---:|
@@ -99,7 +99,7 @@ python scripts/evaluate_all.py --runs runs --episodes 200
 **Methods (trainable):** `ippo`, `mappo`, `mappo_rs`, `mappo_as`, `mappo_rs_as`, `mappo_lag`, `mappo_shield`, `specmarl`, and ablations `specmarl_{nodistill,noshield,indep,noshape,noas,nolag,ippo}`. IDM/MOBIL baselines are evaluated by `evaluate_all.py` without training.
 **Useful flags:** `--n_agents` (scalability), `--comfort` (hard-brake/jerk penalty), `--distill`, `--lag_budget` (sensitivity), `--overrides spec.json` (train with translated specifications).
 
-## Reproducing the paper
+## Reproducing
 
 All tables and figures are produced by one pipeline:
 
@@ -117,10 +117,10 @@ STAGES="eval robust tables" DATA=/path/to/Data bash run_all.sh       # selected 
 | `comfort` | main methods retrained with the comfort penalty |
 | `eval` / `robust` | held-out, unseen-traffic, noise, message-loss and priority evaluations |
 | `sumo` | closed-loop SUMO transfer |
-| `tables` | `paper/tables/*.tex`, `paper/figures/*.pdf` |
+| `tables` | `tables/*.tex`, `figures/*.pdf` |
 
 `DATA` must contain `nl2ltl/datasets/<scenario>/{train,val,test}_seed.jsonl` plus `canonical.json`, and `simulation/highwayenv/highway.sumocfg` for SUMO.
-The paper's runs used `DEVICE=cpu` on a 2&times;A800 server. If training jobs are killed (e.g., by GPU-sharing limits), run `python scripts/clean_incomplete.py` and restart &mdash; finished runs are skipped.
+Runs used `DEVICE=cpu` on a 2&times;A800 server. If training jobs are killed (e.g., by GPU-sharing limits), run `python scripts/clean_incomplete.py` and restart &mdash; finished runs are skipped.
 
 ### Pretrained checkpoints and raw results
 
@@ -147,7 +147,8 @@ nl2spec/        NL->LTL corpus, retrieval baseline, BART training, grammar-const
 sumo/           closed_loop.py (TraCI bridge)
 scripts/        train / evaluate / robustness / tables / figures / packing
 tests/          unit tests
-paper/          generated tables and figures used in the manuscript
+tables/          tables 
+figures/         figures
 results/        NL->LTL scores and SUMO results (full raw results in the release)
 run_all.sh      end-to-end pipeline
 ```
